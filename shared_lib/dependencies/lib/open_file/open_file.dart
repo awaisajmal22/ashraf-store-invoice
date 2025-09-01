@@ -1,0 +1,1 @@
+export 'package:open_file/open_file.dart';

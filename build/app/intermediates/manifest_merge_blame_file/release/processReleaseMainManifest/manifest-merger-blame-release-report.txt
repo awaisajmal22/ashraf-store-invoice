@@ -1,0 +1,260 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.saleapp"
+4    android:versionCode="1001"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+11-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:2:1-76
+11-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:2:18-74
+12    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+12-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:3:1-75
+12-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:3:18-73
+13    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+13-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:4:1-71
+13-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:4:18-69
+14    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+14-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:5:1-70
+14-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:5:18-68
+15    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+15-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:6:1-70
+15-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:6:18-68
+16    <!--
+17         Required to query activities that can process text, see:
+18         https://developer.android.com/training/package-visibility and
+19         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+20
+21         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin.
+22    -->
+23    <queries>
+23-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:44:5-49:15
+24        <intent>
+24-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:45:9-48:18
+25            <action android:name="android.intent.action.PROCESS_TEXT" />
+25-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:46:13-72
+25-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:46:21-70
+26
+27            <data android:mimeType="text/plain" />
+27-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:47:13-50
+27-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:47:19-48
+28        </intent>
+29    </queries>
+30
+31    <permission
+31-->[androidx.core:core:1.13.1] /Users/awais/.gradle/caches/8.10.2/transforms/dfc2fbca530748e569b0737b09fa016f/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+32        android:name="com.example.saleapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+32-->[androidx.core:core:1.13.1] /Users/awais/.gradle/caches/8.10.2/transforms/dfc2fbca530748e569b0737b09fa016f/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+33        android:protectionLevel="signature" />
+33-->[androidx.core:core:1.13.1] /Users/awais/.gradle/caches/8.10.2/transforms/dfc2fbca530748e569b0737b09fa016f/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+34
+35    <uses-permission android:name="com.example.saleapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+35-->[androidx.core:core:1.13.1] /Users/awais/.gradle/caches/8.10.2/transforms/dfc2fbca530748e569b0737b09fa016f/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+35-->[androidx.core:core:1.13.1] /Users/awais/.gradle/caches/8.10.2/transforms/dfc2fbca530748e569b0737b09fa016f/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+36
+37    <application
+38        android:name="android.app.Application"
+38-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:9:9-42
+39        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+39-->[androidx.core:core:1.13.1] /Users/awais/.gradle/caches/8.10.2/transforms/dfc2fbca530748e569b0737b09fa016f/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+40        android:extractNativeLibs="true"
+41        android:icon="@mipmap/ic_launcher"
+41-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:10:9-43
+42        android:label="saleapp" >
+42-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:8:9-32
+43        <activity
+43-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:11:9-32:20
+44            android:name="com.example.saleapp.MainActivity"
+44-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:12:13-41
+45            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+45-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:17:13-163
+46            android:exported="true"
+46-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:13:13-36
+47            android:hardwareAccelerated="true"
+47-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:18:13-47
+48            android:launchMode="singleTop"
+48-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:14:13-43
+49            android:taskAffinity=""
+49-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:15:13-36
+50            android:theme="@style/LaunchTheme"
+50-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:16:13-47
+51            android:windowSoftInputMode="adjustResize" >
+51-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:19:13-55
+52
+53            <!--
+54                 Specifies an Android theme to apply to this Activity as soon as
+55                 the Android process has started. This theme is visible to the user
+56                 while the Flutter UI initializes. After that, this theme continues
+57                 to determine the Window background behind the Flutter UI.
+58            -->
+59            <meta-data
+59-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:24:13-27:17
+60                android:name="io.flutter.embedding.android.NormalTheme"
+60-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:25:15-70
+61                android:resource="@style/NormalTheme" />
+61-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:26:15-52
+62
+63            <intent-filter>
+63-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:28:13-31:29
+64                <action android:name="android.intent.action.MAIN" />
+64-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:29:17-68
+64-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:29:25-66
+65
+66                <category android:name="android.intent.category.LAUNCHER" />
+66-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:30:17-76
+66-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:30:27-74
+67            </intent-filter>
+68        </activity>
+69        <!--
+70             Don't delete the meta-data below.
+71             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java
+72        -->
+73        <meta-data
+73-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:35:9-37:33
+74            android:name="flutterEmbedding"
+74-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:36:13-44
+75            android:value="2" />
+75-->/Users/awais/Desktop/saleapp/android/app/src/main/AndroidManifest.xml:37:13-30
+76
+77        <provider
+77-->[:open_file_android] /Users/awais/Desktop/saleapp/build/open_file_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:9-19:20
+78            android:name="com.crazecoder.openfile.FileProvider"
+78-->[:open_file_android] /Users/awais/Desktop/saleapp/build/open_file_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:10:13-64
+79            android:authorities="com.example.saleapp.fileProvider.com.crazecoder.openfile"
+79-->[:open_file_android] /Users/awais/Desktop/saleapp/build/open_file_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:11:13-88
+80            android:exported="false"
+80-->[:open_file_android] /Users/awais/Desktop/saleapp/build/open_file_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:12:13-37
+81            android:grantUriPermissions="true"
+81-->[:open_file_android] /Users/awais/Desktop/saleapp/build/open_file_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:13:13-47
+82            android:requestLegacyExternalStorage="true" >
+82-->[:open_file_android] /Users/awais/Desktop/saleapp/build/open_file_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:14:13-56
+83            <meta-data
+83-->[:open_file_android] /Users/awais/Desktop/saleapp/build/open_file_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:16:13-18:53
+84                android:name="android.support.FILE_PROVIDER_PATHS"
+84-->[:open_file_android] /Users/awais/Desktop/saleapp/build/open_file_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:17:17-67
+85                android:resource="@xml/filepaths" />
+85-->[:open_file_android] /Users/awais/Desktop/saleapp/build/open_file_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:18:17-50
+86        </provider>
+87        <!--
+88           Declares a provider which allows us to store files to share in
+89           '.../caches/share_plus' and grant the receiving action access
+90        -->
+91        <provider
+91-->[:share_plus] /Users/awais/Desktop/saleapp/build/share_plus/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:13:9-21:20
+92            android:name="dev.fluttercommunity.plus.share.ShareFileProvider"
+92-->[:share_plus] /Users/awais/Desktop/saleapp/build/share_plus/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:14:13-77
+93            android:authorities="com.example.saleapp.flutter.share_provider"
+93-->[:share_plus] /Users/awais/Desktop/saleapp/build/share_plus/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:15:13-74
+94            android:exported="false"
+94-->[:share_plus] /Users/awais/Desktop/saleapp/build/share_plus/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:16:13-37
+95            android:grantUriPermissions="true" >
+95-->[:share_plus] /Users/awais/Desktop/saleapp/build/share_plus/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:17:13-47
+96            <meta-data
+96-->[:open_file_android] /Users/awais/Desktop/saleapp/build/open_file_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:16:13-18:53
+97                android:name="android.support.FILE_PROVIDER_PATHS"
+97-->[:open_file_android] /Users/awais/Desktop/saleapp/build/open_file_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:17:17-67
+98                android:resource="@xml/flutter_share_file_paths" />
+98-->[:open_file_android] /Users/awais/Desktop/saleapp/build/open_file_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:18:17-50
+99        </provider>
+100        <!--
+101           This manifest declared broadcast receiver allows us to use an explicit
+102           Intent when creating a PendingItent to be informed of the user's choice
+103        -->
+104        <receiver
+104-->[:share_plus] /Users/awais/Desktop/saleapp/build/share_plus/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:26:9-32:20
+105            android:name="dev.fluttercommunity.plus.share.SharePlusPendingIntent"
+105-->[:share_plus] /Users/awais/Desktop/saleapp/build/share_plus/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:27:13-82
+106            android:exported="false" >
+106-->[:share_plus] /Users/awais/Desktop/saleapp/build/share_plus/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:28:13-37
+107            <intent-filter>
+107-->[:share_plus] /Users/awais/Desktop/saleapp/build/share_plus/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:29:13-31:29
+108                <action android:name="EXTRA_CHOSEN_COMPONENT" />
+108-->[:share_plus] /Users/awais/Desktop/saleapp/build/share_plus/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:30:17-65
+108-->[:share_plus] /Users/awais/Desktop/saleapp/build/share_plus/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:30:25-62
+109            </intent-filter>
+110        </receiver>
+111
+112        <provider
+112-->[androidx.emoji2:emoji2:1.2.0] /Users/awais/.gradle/caches/8.10.2/transforms/2572c773145932f08e3b72fd0d530e61/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+113            android:name="androidx.startup.InitializationProvider"
+113-->[androidx.emoji2:emoji2:1.2.0] /Users/awais/.gradle/caches/8.10.2/transforms/2572c773145932f08e3b72fd0d530e61/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+114            android:authorities="com.example.saleapp.androidx-startup"
+114-->[androidx.emoji2:emoji2:1.2.0] /Users/awais/.gradle/caches/8.10.2/transforms/2572c773145932f08e3b72fd0d530e61/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+115            android:exported="false" >
+115-->[androidx.emoji2:emoji2:1.2.0] /Users/awais/.gradle/caches/8.10.2/transforms/2572c773145932f08e3b72fd0d530e61/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+116            <meta-data
+116-->[androidx.emoji2:emoji2:1.2.0] /Users/awais/.gradle/caches/8.10.2/transforms/2572c773145932f08e3b72fd0d530e61/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+117                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+117-->[androidx.emoji2:emoji2:1.2.0] /Users/awais/.gradle/caches/8.10.2/transforms/2572c773145932f08e3b72fd0d530e61/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+118                android:value="androidx.startup" />
+118-->[androidx.emoji2:emoji2:1.2.0] /Users/awais/.gradle/caches/8.10.2/transforms/2572c773145932f08e3b72fd0d530e61/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+119            <meta-data
+119-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/awais/.gradle/caches/8.10.2/transforms/bb10008c4b33ee9597583412a41828ed/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+120                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+120-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/awais/.gradle/caches/8.10.2/transforms/bb10008c4b33ee9597583412a41828ed/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+121                android:value="androidx.startup" />
+121-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/awais/.gradle/caches/8.10.2/transforms/bb10008c4b33ee9597583412a41828ed/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+122            <meta-data
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+123                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+123-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+124                android:value="androidx.startup" />
+124-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+125        </provider>
+126
+127        <uses-library
+127-->[androidx.window:window:1.2.0] /Users/awais/.gradle/caches/8.10.2/transforms/aed2861b2b6894f7067df3f3f96b791f/transformed/jetified-window-1.2.0/AndroidManifest.xml:23:9-25:40
+128            android:name="androidx.window.extensions"
+128-->[androidx.window:window:1.2.0] /Users/awais/.gradle/caches/8.10.2/transforms/aed2861b2b6894f7067df3f3f96b791f/transformed/jetified-window-1.2.0/AndroidManifest.xml:24:13-54
+129            android:required="false" />
+129-->[androidx.window:window:1.2.0] /Users/awais/.gradle/caches/8.10.2/transforms/aed2861b2b6894f7067df3f3f96b791f/transformed/jetified-window-1.2.0/AndroidManifest.xml:25:13-37
+130        <uses-library
+130-->[androidx.window:window:1.2.0] /Users/awais/.gradle/caches/8.10.2/transforms/aed2861b2b6894f7067df3f3f96b791f/transformed/jetified-window-1.2.0/AndroidManifest.xml:26:9-28:40
+131            android:name="androidx.window.sidecar"
+131-->[androidx.window:window:1.2.0] /Users/awais/.gradle/caches/8.10.2/transforms/aed2861b2b6894f7067df3f3f96b791f/transformed/jetified-window-1.2.0/AndroidManifest.xml:27:13-51
+132            android:required="false" />
+132-->[androidx.window:window:1.2.0] /Users/awais/.gradle/caches/8.10.2/transforms/aed2861b2b6894f7067df3f3f96b791f/transformed/jetified-window-1.2.0/AndroidManifest.xml:28:13-37
+133
+134        <receiver
+134-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+135            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+135-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+136            android:directBootAware="false"
+136-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+137            android:enabled="true"
+137-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+138            android:exported="true"
+138-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+139            android:permission="android.permission.DUMP" >
+139-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+140            <intent-filter>
+140-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+141                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+141-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+141-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+142            </intent-filter>
+143            <intent-filter>
+143-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+144                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+144-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+144-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+145            </intent-filter>
+146            <intent-filter>
+146-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+147                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+147-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+147-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+148            </intent-filter>
+149            <intent-filter>
+149-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+150                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+150-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+150-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/awais/.gradle/caches/8.10.2/transforms/5aacd87baa6feaa7bece87b01e7698f0/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+151            </intent-filter>
+152        </receiver>
+153    </application>
+154
+155</manifest>

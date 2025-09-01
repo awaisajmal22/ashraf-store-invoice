@@ -1,0 +1,4 @@
+#Sat Aug 30 13:40:28 PKT 2025
+base.0=/Users/awais/Desktop/saleapp/build/app/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex
